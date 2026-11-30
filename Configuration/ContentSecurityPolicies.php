@@ -39,6 +39,7 @@ return Map::fromEntries(
                 new UriValue('*.google.com'),
                 new UriValue('*.googleusercontent.com'),
                 new UriValue('*.openstreetmap.org'),
+                new UriValue('*.openstreetmap.de'),
             ),
             new Mutation(
                 MutationMode::Extend,
@@ -92,6 +93,7 @@ return Map::fromEntries(
                 new UriValue('*.google.com'),
                 new UriValue('*.googleusercontent.com'),
                 new UriValue('*.openstreetmap.org'),
+                new UriValue('*.openstreetmap.de'),
             ),
             new Mutation(
                 MutationMode::Extend,
